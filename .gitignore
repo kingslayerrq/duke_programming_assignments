@@ -20,3 +20,6 @@ obj/**/*
 # ignore specific files
 errors.txt
 *.o
+
+build/
+gamesave.txt
